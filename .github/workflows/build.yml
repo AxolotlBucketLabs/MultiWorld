@@ -33,9 +33,9 @@ jobs:
         run: php tests/smoke.php
       - name: Prepare locked virions
         run: php tools/prepare-devtools-virions.php
-      - name: Build and analyze with DevTools 4.1.1
+      - name: Build and analyze with latest DevTools
         id: build
-        uses: AxolotlBucketLabs/DevTools@c2eb715205a9dcb485a4ecabd17512f32f24d5d7 # v4.1.1
+        uses: AxolotlBucketLabs/DevTools@latest
         with:
           project: .
           virions: .devtools-virions
