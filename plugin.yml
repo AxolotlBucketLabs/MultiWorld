@@ -2,7 +2,7 @@ name: MultiWorld
 author: CzechPMDevs
 authors: [AxolotlBucketLabs, VixikCZ, fuyutsuki, kaliiks]
 api: 5.36.0
-version: 2.1.2
+version: 2.1.3
 main: czechpmdevs\multiworld\MultiWorld
 description: Plugin for managing worlds
 website: https://github.com/AxolotlBucketLabs/MultiWorld
