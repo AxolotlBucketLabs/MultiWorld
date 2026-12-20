@@ -639,12 +639,12 @@
             "source": {
                 "type": "git",
                 "url": "https://github.com/AxolotlBucketLabs/VanillaGenerator.git",
-                "reference": "4a7a5dfe352378f44cdb4a67047a777049ad62eb"
+                "reference": "f5cec2b22c1930614c4621250151864f000fd28a"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/AxolotlBucketLabs/VanillaGenerator/zipball/4a7a5dfe352378f44cdb4a67047a777049ad62eb",
-                "reference": "4a7a5dfe352378f44cdb4a67047a777049ad62eb",
+                "url": "https://api.github.com/repos/AxolotlBucketLabs/VanillaGenerator/zipball/f5cec2b22c1930614c4621250151864f000fd28a",
+                "reference": "f5cec2b22c1930614c4621250151864f000fd28a",
                 "shasum": ""
             },
             "require": {
@@ -686,7 +686,7 @@
             "support": {
                 "source": "https://github.com/AxolotlBucketLabs/VanillaGenerator/tree/main"
             },
-            "time": "2026-11-22T11:15:22+00:00"
+            "time": "2026-12-20T02:12:58+00:00"
         },
         {
             "name": "netresearch/jsonmapper",
