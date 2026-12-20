@@ -195,10 +195,10 @@ class ManageSubCommand extends BaseSubCommand {
 					$player->sendForm($customForm);
 					break;
 				case 7:
-					Server::getInstance()->dispatchCommand($player, "mw setspawn");
+					Server::getInstance()->dispatchCommand($player, "mw setlobby");
 					break;
 				case 8:
-					Server::getInstance()->dispatchCommand($player, "mw setlobby");
+					Server::getInstance()->dispatchCommand($player, "mw setspawn");
 					break;
 			}
 		});
