@@ -92,6 +92,7 @@ duplicate-usage: '§cSử dụng: §7/mw duplicate <Tên thế giới> [Tên m�
 duplicate-exists: '§cThế giới với tên {%0} đã tồn tại.'
 duplicate-levelnotfound: '§cThế giới {%0} không tồn tại.'
 duplicate-done: 'Thế giới {%0} đã được sao chép, tên của bản sao là {%1}'
+duplicate-error: '§cKhông thể sao chép thế giới.'
 
 # Set Spawn
 setspawn-success: '§aĐiểm xuất hiện của thế giới {%0} đã được đặt tại {%1}.'
@@ -102,4 +103,5 @@ setlobby-success: '§aVị trí sảnh chờ của máy chủ trong thế giới
 
 # Forms
 forms-invalid: '§cKết quả không hợp lệ.'
+world-name-invalid: '§cTên thế giới không hợp lệ.'
 ...

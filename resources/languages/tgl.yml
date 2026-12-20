@@ -92,6 +92,7 @@ duplicate-usage: '§cPaggamit: §7/mw duplicate <mundo> [bagongPangalan]'
 duplicate-exists: '§cMayroon nang mundong may pangalang {%0}.'
 duplicate-levelnotfound: '§cWalang mundong {%0}.'
 duplicate-done: '§aNakopya ang mundo {%0}. Ang pangalan ng kopya ay {%1}.'
+duplicate-error: '§cHindi makopya ang mundo.'
 
 # Set Spawn
 setspawn-success: '§aItinakda ang spawn point ng mundong {%0} sa {%1}.'
@@ -102,4 +103,5 @@ setlobby-success: '§aItinakda ang posisyon ng lobby ng server sa mundong {%0} s
 
 # Forms
 forms-invalid: '§cInvalid na resulta.'
+world-name-invalid: '§cHindi wasto ang pangalan ng mundo.'
 ...

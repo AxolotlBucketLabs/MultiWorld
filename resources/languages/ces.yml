@@ -92,6 +92,7 @@ duplicate-usage: '§cPoužij: §7/mw duplicate <svět> [novýNázev]'
 duplicate-exists: '§cSvět s tímto jménem ({%0}) již existuje.'
 duplicate-levelnotfound: '§cSvět {%0} neexistuje.'
 duplicate-done: 'Svět {%0} byl úspěšně zduplikován, jméno zduplikovaného světa: {%1}'
+duplicate-error: '§cSvět se nepodařilo zduplikovat.'
 
 # Set Spawn
 setspawn-success: '§aSpawn světa {%0} byl nastaven na {%1}'
@@ -102,4 +103,5 @@ setlobby-success: '§aLobby nastaveno ve světě {%0} na pozici {%1}'
 
 # Forms
 forms-invalid: '§cPlugin nedostal správnou odpověď.'
+world-name-invalid: '§cNeplatný název světa.'
 ...

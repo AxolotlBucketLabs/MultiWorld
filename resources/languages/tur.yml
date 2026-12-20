@@ -92,6 +92,7 @@ duplicate-usage: '§cKullanım: §7/mw duplicate <dünya> [yeniAd]'
 duplicate-exists: '§c{%0} adında bir dünya zaten mevcut.'
 duplicate-levelnotfound: '§c{%0} dünyası mevcut değil.'
 duplicate-done: '§a{%0} dünyası çoğaltıldı. Kopyanın adı {%1}.'
+duplicate-error: '§cDünya kopyalanamadı.'
 
 # Set Spawn
 setspawn-success: '§a{%0} dünyasının doğma noktası {%1} olarak ayarlandı.'
@@ -102,4 +103,5 @@ setlobby-success: '§aSunucu lobisinin {%0} dünyasındaki konumu {%1} olarak ay
 
 # Forms
 forms-invalid: '§cgeçersiz istek .'
+world-name-invalid: '§cGeçersiz dünya adı.'
 ...

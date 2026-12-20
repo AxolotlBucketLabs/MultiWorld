@@ -49,6 +49,11 @@ class TeleportSubCommand extends BaseSubCommand {
 		/** @var string|null $player */
 		$player = $args["player"] ?? null;
 
+		if(!WorldUtils::isValidWorldName($world)) {
+			$sender->sendMessage(MultiWorld::getPrefix() . LanguageManager::translateMessage($sender, "world-name-invalid"));
+			return;
+		}
+
 		try {
 			$targetWorld = WorldUtils::getLoadedWorldByName($world);
 		} catch(WorldException $e) {

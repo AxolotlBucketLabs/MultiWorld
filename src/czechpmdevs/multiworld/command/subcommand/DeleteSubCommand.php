@@ -46,6 +46,11 @@ class DeleteSubCommand extends BaseSubCommand {
 		/** @var string $worldName */
 		$worldName = $args["worldName"];
 
+		if(!WorldUtils::isValidWorldName($worldName)) {
+			$sender->sendMessage(MultiWorld::getPrefix() . LanguageManager::translateMessage($sender, "world-name-invalid"));
+			return;
+		}
+
 		if(!Server::getInstance()->getWorldManager()->isWorldGenerated($worldName) || !file_exists(Server::getInstance()->getDataPath() . "worlds/$worldName")) {
 			$sender->sendMessage(MultiWorld::getPrefix() . LanguageManager::translateMessage($sender, "delete-levelnotexists", [$worldName]));
 			return;

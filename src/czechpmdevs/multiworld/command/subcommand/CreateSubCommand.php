@@ -53,6 +53,11 @@ class CreateSubCommand extends BaseSubCommand {
 		/** @var string $generatorName */
 		$generatorName = $args["generator"] ?? "normal";
 
+		if(!WorldUtils::isValidWorldName($name)) {
+			$sender->sendMessage(MultiWorld::getPrefix() . LanguageManager::translateMessage($sender, "world-name-invalid"));
+			return;
+		}
+
 		if(Server::getInstance()->getWorldManager()->isWorldGenerated($name)) {
 			$sender->sendMessage(MultiWorld::getPrefix() . LanguageManager::translateMessage($sender, "create-exists", [$name]));
 			return;

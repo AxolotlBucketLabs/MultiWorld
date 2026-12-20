@@ -92,6 +92,7 @@ duplicate-usage: '§cUso: §7/mw duplicate <mundo> [nuevoNombre]'
 duplicate-exists: '§cEl mundo con el nombre {%0} ya existe.'
 duplicate-levelnotfound: '§cEl mundo {%0} no existe.'
 duplicate-done: '§aEl mundo {%0} fue duplicado con el nombre de {%1}'
+duplicate-error: '§cNo se pudo duplicar el mundo.'
 
 # Set Spawn
 setspawn-success: '§aSe estableció el punto de aparición del mundo {%0} en {%1}.'
@@ -102,4 +103,5 @@ setlobby-success: '§aSe estableció la posición del lobby del servidor en el m
 
 # Forms
 forms-invalid: '§cResultado inválido.'
+world-name-invalid: '§cNombre del mundo no válido.'
 ...

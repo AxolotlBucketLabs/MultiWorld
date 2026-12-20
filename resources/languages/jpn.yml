@@ -92,6 +92,7 @@ duplicate-usage: '§c使用方法: §7/mw duplicate <ワールド名> [コピー
 duplicate-exists: '§c{%0} という名前のワールドは既に存在します'
 duplicate-levelnotfound: '§cワールド {%0} は存在しません!'
 duplicate-done: 'ワールド名 {%0} のコピー {%1} を作成しました'
+duplicate-error: '§cワールドを複製できませんでした。'
 
 # Set Spawn
 setspawn-success: '§aワールド {%0} のスポーン地点を {%1} に設定しました。'
@@ -102,4 +103,5 @@ setlobby-success: '§aワールド {%0} のサーバーロビー位置を {%1} �
 
 # Forms
 forms-invalid: '§cフォームに入力した値が異常です'
+world-name-invalid: '§cワールド名が無効です。'
 ...

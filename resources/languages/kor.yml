@@ -92,6 +92,7 @@ duplicate-usage: '§c사용법: §7/mw duplicate <월드> [새이름]'
 duplicate-exists: '§c이름이 {%0}인 월드가 이미 존재합니다.'
 duplicate-levelnotfound: '§c월드 {%0}이(가) 존재하지 않습니다.'
 duplicate-done: '§a월드 {%0}을(를) 복제했습니다. 복제본 이름: {%1}.'
+duplicate-error: '§c월드를 복제할 수 없습니다.'
 
 # Set Spawn
 setspawn-success: '§a월드 {%0}의 스폰 지점을 {%1}(으)로 설정했습니다.'
@@ -102,4 +103,5 @@ setlobby-success: '§a월드 {%0}의 서버 로비 위치를 {%1}(으)로 설정
 
 # Forms
 forms-invalid: '§c잘못된 결과.'
+world-name-invalid: '§c월드 이름이 올바르지 않습니다.'
 ...

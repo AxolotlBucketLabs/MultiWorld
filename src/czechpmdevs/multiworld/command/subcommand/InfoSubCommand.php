@@ -52,6 +52,11 @@ class InfoSubCommand extends BaseSubCommand {
 		}
 
 		if($worldName !== null) {
+			if(!WorldUtils::isValidWorldName($worldName)) {
+				$sender->sendMessage(LanguageManager::translateMessage($sender, "world-name-invalid"));
+				return;
+			}
+
 			if(!Server::getInstance()->getWorldManager()->isWorldGenerated($worldName)) {
 				$sender->sendMessage(LanguageManager::translateMessage($sender, "info-levelnotexists", [$worldName]));
 				return;

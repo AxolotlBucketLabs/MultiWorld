@@ -92,6 +92,7 @@ duplicate-usage: '§c用法：§7/mw duplicate <世界名> [新名称]'
 duplicate-exists: '§c世界 {%0}已存在.'
 duplicate-levelnotfound: '§c世界 {%0} 不存在。'
 duplicate-done: '世界 {%0} 已复制为 {%1}'
+duplicate-error: '§c无法复制世界。'
 
 # Set Spawn
 setspawn-success: '§a世界 {%0} 的出生点已设置为 {%1}。'
@@ -102,4 +103,5 @@ setlobby-success: '§a服务器大厅在世界 {%0} 中的位置已设置为 {%1
 
 # Forms
 forms-invalid: '§c无效结果.'
+world-name-invalid: '§c世界名称无效。'
 ...

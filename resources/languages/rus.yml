@@ -92,6 +92,7 @@ duplicate-usage: '§cИспользование: §7/mw duplicate <мир> [но
 duplicate-exists: '§cМир с именем {%0} уже существует.'
 duplicate-levelnotfound: '§cМира {%0} не существует.'
 duplicate-done: 'Мир {%0} дублируется, имя дубликата {%1}'
+duplicate-error: '§cНе удалось дублировать мир.'
 
 # Set Spawn
 setspawn-success: '§aТочка появления мира {%0} установлена на {%1}'
@@ -102,4 +103,5 @@ setlobby-success: '§aПозиция лобби сервера в мире {%0} 
 
 # Forms
 forms-invalid: '§cНеверный результат.'
+world-name-invalid: '§cНедопустимое имя мира.'
 ...

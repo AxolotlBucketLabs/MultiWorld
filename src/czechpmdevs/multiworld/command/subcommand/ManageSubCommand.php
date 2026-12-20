@@ -78,8 +78,12 @@ class ManageSubCommand extends BaseSubCommand {
 						$name = self::getFormInput($response, 1);
 						$seedInput = self::getFormInput($response, 2);
 						$generator = self::getDropdownSelection($response, 3, $generators);
-						if($name === null || trim($name) === "" || $seedInput === null || (trim($seedInput) !== "" && !is_numeric($seedInput)) || $generator === null) {
+						if($name === null || $seedInput === null || (trim($seedInput) !== "" && !is_numeric($seedInput)) || $generator === null) {
 							$player->sendMessage(LanguageManager::translateMessage($player, "forms-invalid"));
+							return;
+						}
+						if(!WorldUtils::isValidWorldName($name)) {
+							$player->sendMessage(LanguageManager::translateMessage($player, "world-name-invalid"));
 							return;
 						}
 

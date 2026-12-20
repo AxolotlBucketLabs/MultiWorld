@@ -26,6 +26,7 @@ use CortexPE\Commando\args\RawStringArgument;
 use CortexPE\Commando\BaseSubCommand;
 use czechpmdevs\multiworld\MultiWorld;
 use czechpmdevs\multiworld\util\LanguageManager;
+use czechpmdevs\multiworld\util\WorldUtils;
 use pocketmine\command\CommandSender;
 use pocketmine\Server;
 use pocketmine\world\WorldException;
@@ -43,6 +44,11 @@ class LoadSubCommand extends BaseSubCommand {
 	public function onRun(CommandSender $sender, string $aliasUsed, array $args): void {
 		/** @var string $worldName */
 		$worldName = $args["worldName"];
+
+		if(!WorldUtils::isValidWorldName($worldName)) {
+			$sender->sendMessage(MultiWorld::getPrefix() . LanguageManager::translateMessage($sender, "world-name-invalid"));
+			return;
+		}
 
 		if(!Server::getInstance()->getWorldManager()->isWorldGenerated($worldName)) {
 			$sender->sendMessage(MultiWorld::getPrefix() . LanguageManager::translateMessage($sender, "load-notexists", [$worldName]));

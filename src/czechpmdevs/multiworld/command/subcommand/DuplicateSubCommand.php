@@ -29,6 +29,8 @@ use czechpmdevs\multiworld\util\LanguageManager;
 use czechpmdevs\multiworld\util\WorldUtils;
 use pocketmine\command\CommandSender;
 use pocketmine\Server;
+use RuntimeException;
+use function file_exists;
 
 class DuplicateSubCommand extends BaseSubCommand {
 	protected function prepare(): void {
@@ -46,7 +48,12 @@ class DuplicateSubCommand extends BaseSubCommand {
 		$worldName = $args["worldName"];
 		/** @var string $duplicatedWorldName */
 		$duplicatedWorldName = $args["duplicatedWorldName"] ?? $worldName . "_copy";
-		if(Server::getInstance()->getWorldManager()->isWorldGenerated($duplicatedWorldName)) {
+		if(!WorldUtils::isValidWorldName($worldName) || !WorldUtils::isValidWorldName($duplicatedWorldName)) {
+			$sender->sendMessage(MultiWorld::getPrefix() . LanguageManager::translateMessage($sender, "world-name-invalid"));
+			return;
+		}
+
+		if(file_exists(Server::getInstance()->getDataPath() . "worlds/$duplicatedWorldName") || Server::getInstance()->getWorldManager()->isWorldGenerated($duplicatedWorldName)) {
 			$sender->sendMessage(MultiWorld::getPrefix() . LanguageManager::translateMessage($sender, "duplicate-exists", [$duplicatedWorldName]));
 			return;
 		}
@@ -56,7 +63,12 @@ class DuplicateSubCommand extends BaseSubCommand {
 			return;
 		}
 
-		WorldUtils::duplicateWorld($worldName, $duplicatedWorldName);
+		try {
+			WorldUtils::duplicateWorld($worldName, $duplicatedWorldName);
+		} catch(RuntimeException) {
+			$sender->sendMessage(MultiWorld::getPrefix() . LanguageManager::translateMessage($sender, "duplicate-error"));
+			return;
+		}
 		$sender->sendMessage(MultiWorld::getPrefix() . LanguageManager::translateMessage($sender, "duplicate-done", [$worldName, $duplicatedWorldName]));
 	}
 }

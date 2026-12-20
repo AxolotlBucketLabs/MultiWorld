@@ -43,6 +43,11 @@ class UnloadSubCommand extends BaseSubCommand {
 	public function onRun(CommandSender $sender, string $aliasUsed, array $args): void {
 		/** @var string $worldName */
 		$worldName = $args["world"];
+
+		if(!WorldUtils::isValidWorldName($worldName)) {
+			$sender->sendMessage(MultiWorld::getPrefix() . LanguageManager::translateMessage($sender, "world-name-invalid"));
+			return;
+		}
 		
 		if(!Server::getInstance()->getWorldManager()->isWorldGenerated($worldName)) {
 			$sender->sendMessage(MultiWorld::getPrefix() . LanguageManager::translateMessage($sender, "unload-levelnotexists", [$worldName]));

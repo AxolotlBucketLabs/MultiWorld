@@ -126,10 +126,12 @@ class LanguageManager {
 	  "duplicate-exists": "§cWorld with name {%0} already exists.",
 	  "duplicate-levelnotfound": "§cLevel {%0} does not exist.",
 	  "duplicate-done": "World {%0} duplicated, name of the duplicate is {%1}",
+	  "duplicate-error": "§cCould not duplicate world.",
 	  "setspawn-success": "§a{%0} world spawn set to {%1}",
 	  "setlobby-error": "§cCould not update default world: {%0}",
 	  "setlobby-success": "§aServer lobby position set to {%0} at {%1}",
-	  "forms-invalid": "§cInvalid result."
+	  "forms-invalid": "§cInvalid result.",
+	  "world-name-invalid": "§cInvalid world name."
 	}
 	JSON;
 

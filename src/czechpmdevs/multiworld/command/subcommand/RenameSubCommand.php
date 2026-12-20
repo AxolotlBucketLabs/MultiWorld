@@ -46,6 +46,10 @@ class RenameSubCommand extends BaseSubCommand {
 		$worldName = $args["worldName"];
 		/** @var string $newName */
 		$newName = $args["newName"];
+		if(!WorldUtils::isValidWorldName($worldName) || !WorldUtils::isValidWorldName($newName)) {
+			$sender->sendMessage(MultiWorld::getPrefix() . LanguageManager::translateMessage($sender, "world-name-invalid"));
+			return;
+		}
 
 		if(Server::getInstance()->getWorldManager()->isWorldGenerated($newName)) {
 			$sender->sendMessage(MultiWorld::getPrefix() . LanguageManager::translateMessage($sender, "rename-exists", [$newName]));

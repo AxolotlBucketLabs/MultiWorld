@@ -92,6 +92,7 @@ duplicate-usage: '§cPenggunaan: §7/mw duplicate <dunia> [namaBaru]'
 duplicate-exists: '§cDunia dengan nama {%0} sudah ada.'
 duplicate-levelnotfound: '§cLevel {%0} tidak ada.'
 duplicate-done: 'Dunia {%0} berhasil terduplikat, nama duplikatnya adalah {%1}'
+duplicate-error: '§cDunia tidak dapat diduplikasi.'
 
 # Set Spawn
 setspawn-success: '§aTitik spawn dunia {%0} diatur ke {%1}'
@@ -102,4 +103,5 @@ setlobby-success: '§aPosisi lobi server di dunia {%0} diatur ke {%1}'
 
 # Forms
 forms-invalid: '§cHasil tidak valid.'
+world-name-invalid: '§cNama dunia tidak valid.'
 ...

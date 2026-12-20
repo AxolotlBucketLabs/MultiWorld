@@ -92,6 +92,7 @@ duplicate-usage: '§cใช้: §7/mw duplicate <ชื่อโลก> [ชื
 duplicate-exists: '§cชื่อโลก {%0} มีอยู่แล้ว'
 duplicate-levelnotfound: '§cไม่พบโลก {%0}'
 duplicate-done: 'โลก {%0} ได้ถูกคัดลอก, ชื่อโลกที่คัดลอก {%1}'
+duplicate-error: '§cไม่สามารถคัดลอกโลกได้'
 
 # Set Spawn
 setspawn-success: '§aตั้งจุดเกิดของโลก {%0} ที่ {%1} แล้ว'
@@ -102,4 +103,5 @@ setlobby-success: '§aตั้งตำแหน่งล็อบบี้ข�
 
 # Forms
 forms-invalid: '§cผลลัพธ์ไม่ถูกต้อง'
+world-name-invalid: '§cชื่อโลกไม่ถูกต้อง'
 ...
